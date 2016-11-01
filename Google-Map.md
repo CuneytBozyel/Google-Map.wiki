@@ -5,8 +5,17 @@ Sql den kayıt girmeniz gerekmektedir.Ülkelerin enlem boylamlarını buradan bu
 http://www.latlong.net/
 
 
+
+
+
+
 Kaynaklar:
 
 https://developers.google.com/maps/documentation/javascript/get-api-key
 
 http://www.c-sharpcorner.com/article/jquery-based-ajax-asp-net-mvc-google-maps-web-app/
+
+
+
+
+
